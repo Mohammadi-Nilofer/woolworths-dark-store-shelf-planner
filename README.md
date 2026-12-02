@@ -1,6 +1,6 @@
 # Woolworths Dark Store Shelf Planner
 
-![Cover](assets/cover-illustration.png)
+![Cover](cover-illustration.png)
 
 Which grocery categories do customers buy together, and how should a dark
 store lay out its aisles because of it?
