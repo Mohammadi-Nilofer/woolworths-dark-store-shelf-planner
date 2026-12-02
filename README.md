@@ -5,7 +5,7 @@
 Which grocery categories do customers buy together, and how should a dark
 store lay out its aisles because of it?
 
-**Live planner : ** https://woolie.netlify.app
+**Live planner :** https://woolie.netlify.app
 
 ## Business problem
 Dark-store layouts are often planned on category logic or gut feel. That can
